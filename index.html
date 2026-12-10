@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>CampusShield | Phishing Awareness Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-inner"><div class="brand"><span class="mark" aria-hidden="true">CS</span> CampusShield</div><span class="tag">ETHICAL HACKING · LAB 03</span></div></header>
+  <main class="wrap">
+    <div class="notice"><strong>Security awareness simulation.</strong> Fictional campus. Demo data only. No real login or credential collection.</div>
+    <section class="hero"><p class="eyebrow">SOCIAL ENGINEERING / PHISHING</p><h1>Think before you trust.</h1><p>Explore how a suspicious email can lead to a fake sign-in screen, then learn how to recognize the warning signs.</p></section>
+    <div class="layout">
+      <section class="panel" aria-labelledby="email-heading">
+        <p class="eyebrow">01 / EMAIL ANALYSIS</p><h2 id="email-heading">Inspect the message</h2>
+        <div class="mail"><div class="mail-label">Annotated fictional example — not a real email</div><p><strong>From:</strong> Notice Desk &lt;notice@campus-alert.example&gt;</p><p><strong>Subject:</strong> Account verification notice (simulation)</p><hr><p>This classroom example represents a message claiming that a student account requires verification.</p><div class="flag"><strong>Warning sign 1:</strong> An unfamiliar sender domain.</div><div class="flag"><strong>Warning sign 2:</strong> Pressure to act urgently.</div><div class="flag"><strong>Warning sign 3:</strong> A link to an unexpected sign-in page.</div></div>
+        <button id="open-demo" class="secondary" type="button">Inspect simulated login screen</button>
+      </section>
+      <section class="panel" id="login-panel" aria-labelledby="login-heading" hidden>
+        <p class="eyebrow">02 / LOGIN SIMULATION</p><h2 id="login-heading" tabindex="-1">Student portal demo</h2><p class="muted">Select the supplied fictional account and demo code. Real credentials cannot be entered.</p>
+        <form id="demo-form" novalidate autocomplete="off">
+          <label for="account">Demo student account</label>
+          <select id="account" required aria-describedby="account-error"><option value="">Choose an account</option><option value="demo.student@example.test">demo.student@example.test</option><option value="invalid">Invalid demo account (test)</option></select>
+          <p class="error" id="account-error" aria-live="polite"></p>
+          <label for="code">Demo access code</label>
+          <select id="code" required aria-describedby="code-error"><option value="">Choose a code</option><option value="DEMO1234">DEMO1234 (valid demo code)</option><option value="DEMO0000">DEMO0000 (invalid demo code)</option></select>
+          <p class="error" id="code-error" aria-live="polite"></p>
+          <button class="primary" type="submit">Simulate sign-in</button>
+          <button class="secondary" type="reset">Clear selections</button>
+        </form>
+        <p class="muted small">This is not authentication. All validation happens locally in the browser.</p>
+        <section id="result" class="result" aria-labelledby="result-heading" hidden><h3 id="result-heading" tabindex="-1">Simulation complete: phishing awareness</h3><p>You selected the correct dummy credentials. On a malicious website, a similar action could expose real credentials to an attacker.</p><p><strong>In this lab:</strong> no credentials were collected or sent.</p></section>
+      </section>
+      <section class="panel guide" aria-labelledby="guide-heading"><p class="eyebrow">03 / DEFENSIVE CHECKLIST</p><h2 id="guide-heading">Stay protected</h2><ul><li>Verify the sender and destination domain independently.</li><li>Open official websites directly instead of following unexpected links.</li><li>Never share passwords or one-time codes.</li><li>Use multi-factor authentication and report suspicious messages.</li></ul></section>
+    </div>
+  </main>
+  <footer class="wrap">CampusShield · Classroom demonstration · No connection to any real institution.</footer>
+</body>
+</html>
